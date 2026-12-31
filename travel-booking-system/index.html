@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TripWay | Travel Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">T</span> TripWay</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#trips">Available Trips</a>
+      <a href="#bookings">My Bookings</a>
+    </nav>
+    <a class="nav-button" href="#trips">Book a trip</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">TRAVEL MADE SIMPLE</p>
+        <h1>Your next journey<br><span>starts here.</span></h1>
+        <p class="hero-copy">Find a route, reserve your seats and get ready to travel. Simple booking, clear prices.</p>
+        <a class="primary-button" href="#trips">Explore available trips</a>
+        <div class="hero-note"><span class="status-dot"></span> Easy and convenient bus reservations</div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-top"><span>PLAN YOUR JOURNEY</span><span class="mini-icon">✦</span></div>
+        <div class="route-visual">
+          <div class="route-point"><span class="point"></span><div><small>DEPARTURE</small><strong>Lagos</strong></div></div>
+          <div class="route-line"></div>
+          <div class="route-point"><span class="point destination"></span><div><small>DESTINATION</small><strong>Abuja</strong></div></div>
+        </div>
+        <div class="hero-card-bottom"><span>Comfortable journeys.</span><strong>₦12,000+</strong></div>
+      </div>
+    </section>
+
+    <section class="section" id="trips">
+      <div class="section-heading">
+        <div><p class="eyebrow">CHOOSE YOUR ROUTE</p><h2>Available trips</h2></div>
+        <p>Choose a destination to begin your booking.</p>
+      </div>
+
+      <div class="trip-grid">
+        <article class="trip-card">
+          <div class="trip-image lagos"><span class="trip-tag">POPULAR ROUTE</span><span class="trip-symbol">↗</span></div>
+          <div class="trip-info">
+            <p class="trip-label">TRIP 101</p><h3>Lagos <span>→</span> Abuja</h3>
+            <div class="trip-meta"><span>15 seats initially</span><strong>₦45,000</strong></div>
+            <form action="/cgi-bin/booking.cgi" method="get">
+              <input type="hidden" name="action" value="book">
+              <input type="hidden" name="tripId" value="101">
+              <button class="card-button" type="submit">Book this trip <span>→</span></button>
+            </form>
+          </div>
+        </article>
+
+        <article class="trip-card">
+          <div class="trip-image ibadan"><span class="trip-tag">INTERCITY</span><span class="trip-symbol">↗</span></div>
+          <div class="trip-info">
+            <p class="trip-label">TRIP 102</p><h3>Ibadan <span>→</span> Port Harcourt</h3>
+            <div class="trip-meta"><span>10 seats initially</span><strong>₦38,000</strong></div>
+            <form action="/cgi-bin/booking.cgi" method="get">
+              <input type="hidden" name="action" value="book">
+              <input type="hidden" name="tripId" value="102">
+              <button class="card-button" type="submit">Book this trip <span>→</span></button>
+            </form>
+          </div>
+        </article>
+
+        <article class="trip-card">
+          <div class="trip-image osogbo"><span class="trip-tag">BUDGET FRIENDLY</span><span class="trip-symbol">↗</span></div>
+          <div class="trip-info">
+            <p class="trip-label">TRIP 103</p><h3>Osogbo <span>→</span> Lagos</h3>
+            <div class="trip-meta"><span>20 seats initially</span><strong>₦12,000</strong></div>
+            <form action="/cgi-bin/booking.cgi" method="get">
+              <input type="hidden" name="action" value="book">
+              <input type="hidden" name="tripId" value="103">
+              <button class="card-button" type="submit">Book this trip <span>→</span></button>
+            </form>
+          </div>
+        </article>
+      </div>
+      <p class="section-footnote">Live remaining seat counts are checked by the C booking program when you open a booking form.</p>
+    </section>
+
+    <section class="booking-banner" id="bookings">
+      <div><p class="eyebrow">YOUR TRAVEL DETAILS</p><h2>Already made a reservation?</h2><p>View the bookings saved by the C backend.</p></div>
+      <form action="/cgi-bin/booking.cgi" method="get">
+        <input type="hidden" name="action" value="list">
+        <button class="light-button" type="submit">View all bookings <span>→</span></button>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">T</span> TripWay</a><p>Simple Travel Booking System · Powered by C</p></footer>
+</body>
+</html>
